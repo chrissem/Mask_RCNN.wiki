@@ -13,6 +13,6 @@
 
 **# 6:Run model on nuclei only, cell only, run model on low quality and lesional data**
 
-**# 7:Extend database with stratum corneum, etc. **
+**# 7:Extend database with stratum corneum, etc.**
 
 **# 8:How to classify skinlayers?**
