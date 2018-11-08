@@ -5,7 +5,19 @@
 * wpm_rawdata -> wpm_r4wd4t4
 * wpm_results -> wpm_r3sults
 
+- shrink labels and segs to 128x128 -> 2nd 128x128 dataset
+- train and evaluate (performance) two separate networks: nuclei and cells
+- train a pristine network
+- other models: Detectron
+- test ResNet only output
+- use 2photon information
+
+
 **# 3:Check usability of Labelbox**
+-- import files and labels
+-- customize GUI
+-- import existing categorization (WPM, AD, Evonik)
+
 This also quite cool for future projects http://www.robots.ox.ac.uk/~vgg/software/via/
 
 **# 4:Update timeframe for project**
@@ -18,4 +30,5 @@ This also quite cool for future projects http://www.robots.ox.ac.uk/~vgg/softwar
 
 **# 8:How to classify skinlayers?**
 
-- [x] 
+**# Projekt am UKE anmelden -> Volker **
+
