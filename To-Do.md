@@ -18,4 +18,4 @@ This also quite cool for future projects http://www.robots.ox.ac.uk/~vgg/softwar
 
 **# 8:How to classify skinlayers?**
 
-- [ ] 
+- [x] 
