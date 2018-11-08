@@ -17,3 +17,5 @@ This also quite cool for future projects http://www.robots.ox.ac.uk/~vgg/softwar
 **# 7:Extend database with stratum corneum, etc.**
 
 **# 8:How to classify skinlayers?**
+
+- [ ] 
