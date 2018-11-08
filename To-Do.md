@@ -5,13 +5,19 @@
 * wpm_rawdata -> wpm_r4wd4t4
 * wpm_results -> wpm_r3sults
 
-- shrink labels and segs to 128x128 -> 2nd 128x128 dataset
-- compare 128 vs 512
-- photoncount vs grayscale
-- train and evaluate (performance) two separate networks: nuclei and cells
-- train a pristine network
-- other models: Detectron
-- test ResNet only output
+- shrink labels and segs to 128x128 -> 2nd 128x128 dataset !
+- compare 128 vs 512 !
+- photoncount vs grayscale !
+- train and evaluate (performance) two separate networks: nuclei and cells !
+- train a pristine network !
+- other models: Detectron ?
+- test ResNet only output ?
+
+** Classification only **
+- AD
+ - 20 Pat / 20 Pro
+- WPM
+ - 10 Pro / 10 Pat
 
 **# 3:Check usability of Labelbox**
 -- import files and labels
