@@ -1,6 +1,6 @@
 **# 1:Chrissem now owner of Project**
 
-**# 2:Moved bucket to new bucket**
+**# 2:Moved b to new b**
 * insilico -> 1ns1l1co
 * wpm_rawdata -> wpm_r4wd4t4
 * wpm_results -> wpm_r3sults
