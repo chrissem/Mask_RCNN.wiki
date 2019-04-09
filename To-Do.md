@@ -11,7 +11,8 @@
 - train and evaluate (performance) two separate networks: nuclei and cells !
 - train a pristine network !
 - other models
-* Detectron
+  - Detectron
+  - MobileNet
 - test ResNet only output ?
 
 ** Classification only **
