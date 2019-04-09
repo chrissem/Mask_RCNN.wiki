@@ -13,6 +13,7 @@
 - other models
   - Detectron
   - MobileNet
+  - https://github.com/tensorflow/models/blob/master/research/slim/nets/mobilenet/madds_top1_accuracy.png
 - test ResNet only output ?
 
 ** Classification only **
@@ -39,4 +40,3 @@ This also quite cool for future projects http://www.robots.ox.ac.uk/~vgg/softwar
 **# 8:How to classify skinlayers?**
 
 **# Projekt am UKE anmelden -> Volker **
-
