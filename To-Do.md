@@ -10,8 +10,8 @@
 - photoncount vs grayscale !
 - train and evaluate (performance) two separate networks: nuclei and cells !
 - train a pristine network !
-* other models
-** Detectron
+- other models
+* Detectron
 - test ResNet only output ?
 
 ** Classification only **
