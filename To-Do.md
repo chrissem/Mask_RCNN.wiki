@@ -2,7 +2,7 @@
 
 **# 2: Definition of Layers **
 
-# We have not found a clear definition for a strict border between stratum granulosum and stratum spinosum in the histological literature, be it molecular or mophological . The literature stongly suggests that the cellular differentiation is continuous. Hence we decided to sort them according to both: 
+ - We have not found a clear definition for a strict border between stratum granulosum and stratum spinosum in the histological literature, be it molecular or mophological . The literature stongly suggests that the cellular differentiation is continuous. Hence we decided to sort them according to both: 
 
 * Cell / Nucleus ratio
 * NADH Density around nucleus
