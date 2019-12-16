@@ -1,9 +1,20 @@
 **# 1:Chrissem now owner of Project**
 
-**# 2:Moved b to new b**
-* insilico -> 1ns1l1co
-* wpm_rawdata -> wpm_r4wd4t4
-* wpm_results -> wpm_r3sults
+**# 2: Definition of Layers **
+
+# We have not found a clear definition for a strict border between stratum granulosum and stratum spinosum in the histological literature, be it molecular or mophological . The literature stongly suggests that the cellular differentiation is continuous. Hence we decided to sort them according to both: 
+
+* Cell / Nucleus ratio
+* NADH Density around nucleus
+
+The Value assigned for the sorted cells will be any number between 0 and 1. 
+
+**# 3: Segmentation Guidelines
+
+**# 7:Extend database with stratum corneum, etc.**
+
+
+
 
 - shrink labels and segs to 128x128 -> 2nd 128x128 dataset ! CM
 - compare 128 vs 512 !
@@ -23,21 +34,30 @@
 - WPM
  - 10 Pro / 10 Pat
 
-**# 3:Check usability of Labelbox** MS
--- import files and labels
--- customize GUI
--- import existing categorization (WPM, AD, Evonik)
-
-This also quite cool for future projects http://www.robots.ox.ac.uk/~vgg/software/via/
-
-**# 4:Update timeframe for project**
-
-**# 5:Update and finalise application**
+**# 3:
 
 **# 6:Run model on nuclei only, cell only, run model on low quality and lesional data**
 
-**# 7:Extend database with stratum corneum, etc.**
+**# 4:Update timeframe for project**
+ - 
+
+**# 5:Update and finalise application**
+
+
+
+
+
+- 
 
 **# 8:How to classify skinlayers?**
+- Melanin Caps erstmal weglassen.
+
+
+
+definition zell schichten in multiphotonen bildern
+
 
 **# Projekt am UKE anmelden -> Volker **
+
+
+This also quite cool for future projects http://www.robots.ox.ac.uk/~vgg/software/via/
