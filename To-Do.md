@@ -2,10 +2,15 @@
 
 **# 2: Definition of Layers **
 
- - We have not found a clear definition for a strict border between stratum granulosum and stratum spinosum in the histological literature, be it molecular or mophological . The literature stongly suggests that the cellular differentiation is continuous. Hence we decided to sort them according to both: 
+ - We have not found a clear definition for a strict border between keratinocytes in strata granulosum and  spinosum in the histological literature, be it molecular or mophological . The literature stongly suggests that the cellular differentiation is continuous. Hence we decided to sort all keratinocytes according to: 
 
--- Cell / Nucleus ratio
--- NADH Density around nucleus
+## - Cell / Nucleus ratio
+## - NADH Density around nucleus
+Helle Pixel zu Fläche
+Kern / Fläche Ratio
+Kerninhalt
+Entropy Zelle
+
 
 The Value assigned for the sorted cells will be any number between 0 and 1. 
 
@@ -13,11 +18,20 @@ The Value assigned for the sorted cells will be any number between 0 and 1.
 - All keratinocytes with a single nucleus
 - All nuclei
 - Strata will be tagged globally. Mixed strata will get mixed tag
-
+- dermis will be globally segmented
+- Melanin Caps erstmal weglassen.
 
 **# 4:Extend database with stratum corneum, etc.**
 
+**# 5: Photon count **
 
+- Does including Photoncount improve Model?
+-Test photoncount in model : Photoncount vs. MPT morphology vs. Multimodal
+
+
+**# 5: Improve Model ** 
+
+- Train network on 8 bit vs 16 bit
 - shrink labels and segs to 128x128 -> 2nd 128x128 dataset ! CM
 - compare 128 vs 512 !
 - photoncount vs grayscale !
@@ -30,20 +44,12 @@ The Value assigned for the sorted cells will be any number between 0 and 1.
   - https://github.com/tensorflow/models/blob/master/research/slim/nets/mobilenet/madds_top1_accuracy.png
 - test ResNet only output ?
 
-** Classification only **
-- AD
- - 20 Pat / 20 Pro
-- WPM
- - 10 Pro / 10 Pat
+**# 6:Run model on nuclei only, cell only, run model on low quality and lesional data, run model on AD dataset**
 
-**# 3:
-
-**# 6:Run model on nuclei only, cell only, run model on low quality and lesional data**
-
-**# 4:Update timeframe for project**
+**# 7:Update timeframe for project**
  - 
 
-**# 5:Update and finalise application**
+**# 8:Update and finalise application**
 
 
 
@@ -52,8 +58,6 @@ The Value assigned for the sorted cells will be any number between 0 and 1.
 - 
 
 **# 8:How to classify skinlayers?**
-- Melanin Caps erstmal weglassen.
-
 
 
 definition zell schichten in multiphotonen bildern
