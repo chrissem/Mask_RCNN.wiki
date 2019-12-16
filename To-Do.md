@@ -4,16 +4,18 @@
 
  - We have not found a clear definition for a strict border between stratum granulosum and stratum spinosum in the histological literature, be it molecular or mophological . The literature stongly suggests that the cellular differentiation is continuous. Hence we decided to sort them according to both: 
 
-* Cell / Nucleus ratio
-* NADH Density around nucleus
+-- Cell / Nucleus ratio
+-- NADH Density around nucleus
 
 The Value assigned for the sorted cells will be any number between 0 and 1. 
 
 **# 3: Segmentation Guidelines
+- All keratinocytes with a single nucleus
+- All nuclei
+- Strata will be tagged globally. Mixed strata will get mixed tag
 
-**# 7:Extend database with stratum corneum, etc.**
 
-
+**# 4:Extend database with stratum corneum, etc.**
 
 
 - shrink labels and segs to 128x128 -> 2nd 128x128 dataset ! CM
