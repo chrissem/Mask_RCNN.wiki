@@ -1,4 +1,3 @@
-**# 1:Chrissem now owner of Project**
 
 **# 2: Definition of Layers **
 
@@ -19,17 +18,18 @@ The Value assigned for the sorted cells will be any number between 0 and 1.
 - All nuclei
 - Strata will be tagged globally. Mixed strata will get mixed tag
 - dermis will be globally segmented
-- Melanin Caps erstmal weglassen.
+- Melanin Caps  weglassen.
 
 **# 4:Extend database with stratum corneum, etc.**
 
 **# 5: Photon count **
 
-- Does including Photoncount improve Model?
--Test photoncount in model : Photoncount vs. MPT morphology vs. Multimodal
+- Does including Photoncount improve Model and segmentation?
+- Test photoncount in model : Photoncount vs. MPT morphology vs. Multimodal 
+- Do we lose the temporal component through the convolutions of the deep learning model? 
+- 
 
-
-**# 5: Improve Model ** 
+**# 6: Improve Model ** 
 
 - Train network on 8 bit vs 16 bit
 - shrink labels and segs to 128x128 -> 2nd 128x128 dataset ! CM
