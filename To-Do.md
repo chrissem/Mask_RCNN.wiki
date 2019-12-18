@@ -3,8 +3,8 @@
 
  - We have not found a clear definition for a strict border between keratinocytes in strata granulosum and  spinosum in the histological literature, be it molecular or mophological . The literature stongly suggests that the cellular differentiation is continuous. Hence we decided to sort all keratinocytes according to: 
 
-## - Cell / Nucleus ratio
-## - NADH Density around nucleus
+ - Cell / Nucleus ratio
+ - NADH Density around nucleus
 Helle Pixel zu Fläche
 Kern / Fläche Ratio
 Kerninhalt
@@ -47,23 +47,7 @@ The Value assigned for the sorted cells will be any number between 0 and 1.
 **# 6:Run model on nuclei only, cell only, run model on low quality and lesional data, run model on AD dataset**
 
 **# 7:Update timeframe for project**
- - 
 
 **# 8:Update and finalise application**
+- Projekt am UKE anmelden -> Volker
 
-
-
-
-
-- 
-
-**# 8:How to classify skinlayers?**
-
-
-definition zell schichten in multiphotonen bildern
-
-
-**# Projekt am UKE anmelden -> Volker **
-
-
-This also quite cool for future projects http://www.robots.ox.ac.uk/~vgg/software/via/
